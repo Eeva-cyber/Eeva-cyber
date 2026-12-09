@@ -1,53 +1,63 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Ee Va Tan. I build AI agents, identity systems and interfaces. Computing and Software Systems at the University of Melbourne, software developer at NUU Cognition." src="assets/banner-light.svg">
+  <img alt="Ee Va Tan. I make agents, identity systems, and the interfaces around them. CS student at the University of Melbourne, developer at NUU Cognition. Illustration of a small town with two houses, trees, a pond, a cat and a person walking with a laptop." src="assets/banner-light.svg">
 </picture>
 
-Hi, I'm Eeva. I study Computing and Software Systems at the University of Melbourne, Australia, and work as a software developer at NUU Cognition. I build AI agents, identity systems, and the interfaces people use to work with them.
+I'm Eeva. I study Computing and Software Systems at the University of Melbourne and write software at NUU Cognition. Most of my code is TypeScript and Python, and most of my weekends seem to turn into hackathons.
 
 ## Building now
 
-- **Portfolio**: my personal site, rebuilt as a voxel diorama town. <!-- LINK: add the URL once it's live -->
+- **Portfolio**: my site, being rebuilt as the little town in the banner. <!-- LINK: add the URL once it's live -->
 - **Calibrate**: agentic investment research. <!-- LINK: add the URL once it's public -->
-- **Switchboard**: a Discord bot that runs my AI agents on a schedule, asks before risky actions, and sends me daily updates.
-- **[Nowaki Visuals](https://nowakivisuals.com.au)**: a client website for a Melbourne events photography and videography business ([repo](https://github.com/nowaki-visuals/nowaki-visuals-website)).
+- **Switchboard**: a Discord bot that runs my AI agents on a schedule, checks with me before anything risky, and sends me a daily summary.
+- **[Nowaki Visuals](https://nowakivisuals.com.au)**: a website for a Melbourne events photography and videography business ([repo](https://github.com/nowaki-visuals/nowaki-visuals-website)).
 
-## Selected work
+## Competition projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eeva-cyber/bloom"><img src="assets/bloom.png" alt="Bloom welcome screen"></a>
-      <br><b><a href="https://github.com/Eeva-cyber/bloom">Bloom</a></b>: 🏆 Catalyst 2026, first place overall
-      <br>A calm first stop for period questions: scenario lessons, a private cycle tracker and a help finder. Built with my team.
-      <br><a href="https://bloom-catalyst-2026.vercel.app">Live site</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eeva-cyber/kinstellation_codebrew"><img src="assets/kinstellation.png" alt="Kinstellation start screen"></a>
-      <br><b><a href="https://github.com/Eeva-cyber/kinstellation_codebrew">Kinstellation</a></b>: 🏆 Codebrew, track winner
-      <br>Kinship-based oral history for Aboriginal and Torres Strait Islander families: people are stars, families are constellations. Built with my team.
-      <br><a href="https://kinstellation.vercel.app">Live site</a>
+    <td width="300"><a href="https://bloom-catalyst-2026.vercel.app"><img src="assets/bloom.png" width="300" alt="Bloom's welcome screen"></a></td>
+    <td valign="top">
+      <b>Bloom</b> · 1st overall, CISSA Catalyst 2026<br><br>
+      A first stop for period questions, made for pre-teens. You learn by visiting seven towns on Menstrome Island, and the cycle tracker never leaves your phone. Built with my team.<br><br>
+      <a href="https://bloom-catalyst-2026.vercel.app">Try it</a> · <a href="https://github.com/Eeva-cyber/bloom">Code</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eeva-cyber/ai_business_hackathon"><img src="assets/cornerman.png" alt="Cornerman landing page"></a>
-      <br><b><a href="https://github.com/Eeva-cyber/ai_business_hackathon">Cornerman</a></b>: AI in Business Hackathon
-      <br>A voice roleplay coach that finds a real-estate agent's weakest sales skill and drills it against the firm's playbook.
-      <br><a href="https://aibusinesshackathon.vercel.app">Live site</a>
+    <td width="300"><a href="https://kinstellation.vercel.app"><img src="assets/kinstellation.png" width="300" alt="Kinstellation's start screen: a glowing title over a night sky"></a></td>
+    <td valign="top">
+      <b>Kinstellation</b> · Track winner, Codebrew<br><br>
+      Family history for Aboriginal and Torres Strait Islander communities, drawn as a night sky. Each person is a star, their stories orbit as planets, and time follows Indigenous seasons instead of months. Built with my team.<br><br>
+      <a href="https://kinstellation.vercel.app">Try it</a> · <a href="https://github.com/Eeva-cyber/kinstellation_codebrew">Code</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eeva-cyber/spam-detector"><img src="assets/phishing.png" alt="Phishing Detector flagging a fake PayPal email"></a>
-      <br><b><a href="https://github.com/Eeva-cyber/spam-detector">Phishing Detector</a></b>
-      <br>Paste an email and get an explainable verdict from header, link, sender and content rules. No ML, no external calls.
-      <br><a href="https://spam-detector-psi.vercel.app">Live site</a>
+  </tr>
+  <tr>
+    <td width="300"><a href="https://github.com/Eeva-cyber/free-find"><img src="assets/freefind.svg" width="300" alt="Illustration: a cardboard box of free items with a FREE tag"></a></td>
+    <td valign="top">
+      <b>FreeFind</b> · Track winner, MelbourneHack 2025<br><br>
+      An iOS app for giving away things you'd otherwise throw out. Snap a photo, and it suggests a category and estimates how much CO₂ you saved. Jack Ren led the code and Sihan Ren presented. I made the slides, presented, and worked through the tech stack with Jack.<br><br>
+      <a href="https://github.com/Eeva-cyber/free-find">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300"><a href="https://aibusinesshackathon.vercel.app"><img src="assets/cornerman.png" width="300" alt="Cornerman's landing page: Practise the call you keep losing"></a></td>
+    <td valign="top">
+      <b>Cornerman</b> · Forward: AI in Business Hackathon<br><br>
+      Real-estate agents practise the call they keep losing. A voice client pushes back, and Cornerman scores the agent against their own firm's playbook. Built with my team.<br><br>
+      <a href="https://aibusinesshackathon.vercel.app">Try it</a> · <a href="https://github.com/Eeva-cyber/ai_business_hackathon">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="300"><a href="https://cosmicmask.vercel.app"><img src="assets/cosmic.png" width="300" alt="COSMIC's landing page"></a></td>
+    <td valign="top">
+      <b>COSMIC</b> · Entrepreneurship competition<br><br>
+      Our pitch: makeup printed onto a mask that dissolves onto your skin, matched to your face. This is the website we pitched with. Built with my team.<br><br>
+      <a href="https://cosmicmask.vercel.app">Visit</a> · <a href="https://github.com/Eeva-cyber/COSMIC">Code</a>
     </td>
   </tr>
 </table>
 
-**More wins:** 🏆 Jane Street Estimathon, first place · 🏆 MelbourneHack 2025, track winner with [FreeFind](https://github.com/Eeva-cyber/free-find), an iOS app for donating and finding free goods.
-
-**Mostly working in:** TypeScript, Next.js and React · Python · Swift and Flutter for mobile.
+Also: 1st place at the Jane Street Estimathon. No code for that one, just estimating.
 
 ## Recently
 
@@ -56,6 +66,6 @@ Hi, I'm Eeva. I study Computing and Software Systems at the University of Melbou
 - **2026-12-08**: Built the Nowaki Visuals site from its design and connected its contact form to email. ([log](devlog/2026-12.md#2026-12-08))
 <!-- RECENTLY:END -->
 
-## Contact
+## Say hi
 
 [LinkedIn](https://www.linkedin.com/in/eevatan/)
