@@ -1,7 +1,7 @@
 ---
 name: devlog
 schedule: "0 23 * * *"  # Australia/Melbourne
-repos: [Eeva-cyber/Eeva-cyber, Eeva-cyber/*]
+repos: [Eeva-cyber/Eeva-cyber, Eeva-cyber/*, contributed:Eeva-cyber]
 channel: devlog
 auto_allow: [read, edit devlog/*, edit README.md "Recently" section]
 needs_approval: [commit, push]
@@ -18,8 +18,10 @@ WHERE YOU WRITE
 
 STEP 1: GATHER TODAY'S WORK
 All times are Australia/Melbourne. The window is from 23:00 yesterday to 23:00 today (now). The entry is dated today.
-1. List the repos Eeva owns: `gh repo list Eeva-cyber --limit 200 --json name,visibility,isArchived,isFork,pushedAt`. `Eeva-cyber/*` in the frontmatter means exactly this list. Organisation repos (NUU-Cognition, nowaki-visuals, clubs, uni subject orgs) are never included, even if Eeva commits there.
-2. Skip repos whose `pushedAt` is before the window start.
+1. List the repos to read:
+   - Repos Eeva owns: `gh repo list Eeva-cyber --limit 200 --json name,visibility,isArchived,isFork,pushedAt`. `Eeva-cyber/*` in the frontmatter means exactly this list.
+   - Repos she contributes to (`contributed:Eeva-cyber`): `gh api "user/repos?affiliation=collaborator,organization_member&per_page=100" --paginate`. This covers organisation and client repos (for example NUU-Cognition, nowaki-visuals). You only **read** these, and only Eeva's own commits in them. Never write to them, comment on them, or open issues or PRs.
+2. Skip repos whose `pushed_at` / `pushedAt` is before the window start.
 3. For each remaining repo, list its branches and fetch commits in the window on every branch (`gh api repos/<owner>/<repo>/commits?sha=<branch>&since=<ISO>&until=<ISO>`). Remove duplicates by SHA.
 4. Keep only commits authored by Eeva: author login `Eeva-cyber`, or author name `Eeva` / `Ee Va` / `Eeva-cyber`. Ignore teammates' commits, bot commits, and merge commits with no other changes.
 5. **Exclude this job's own commits**: any commit in `Eeva-cyber/Eeva-cyber` that only touches `devlog/` or the README "Recently" section. Those are not work, and counting them would create a loop.
@@ -31,7 +33,9 @@ Never pad. One typo fix is a real commit, but it doesn't need a dramatic sentenc
 
 STEP 3: WRITE THE ENTRY (PRIVACY RULES ARE STRICT)
 The profile repo is public. Before writing, check each repo's visibility at run time (it can change).
-- Public repos: you may name them and link to them (`[bloom](https://github.com/Eeva-cyber/bloom)`) and describe what changed.
+- Public repos Eeva owns: you may name them and link to them (`[bloom](https://github.com/Eeva-cyber/bloom)`) and describe what changed.
+- Projects listed by name in the README's "Building now" section (for example Portfolio, Nowaki Visuals, Calibrate, Switchboard): you may use that project name even if its repo is private or belongs to an organisation. Describe the work only at the level of a visitor-facing feature ("connected the contact form to email"). Never mention code, file names, internal task names, client people or business details.
+- Organisation repos not listed in "Building now": never name them. NUU Cognition work is always "work project", with no repo names, product internals or task names.
 - Private repos: never name the repo. Never quote its commit messages, file names, branch names, code, or people's names. Describe the work generically by kind:
   - client repos (for example anything about a client's website or portfolio) → "client website"
   - repos that copy or back up work code, or anything to do with Eeva's job → "work project"
